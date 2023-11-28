@@ -1,5 +1,5 @@
 ### What does “OSI” stand for?
-- Open System Interconnection
+-Open System Interconnection
 
 ### List the 7 layers of the OSI model and what each one is responsible for.
 -Physical Layer: actual physical connection between the devices
