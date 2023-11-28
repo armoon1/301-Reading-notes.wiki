@@ -27,3 +27,7 @@ Transport Layer, Session Layer, Presentation Layer, and Application Layer are so
 -Packet is a formatted unit of data that being transmitted from source to destination.
 
 ### What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?
+-Packet Capture: Wireshark captures and analyzes network packets, aiding benevolent purposes like network troubleshooting but can be misused for nefarious activities, such as eavesdropping on sensitive data.
+-Protocol Analysis: Wireshark examines network protocols for benevolent tasks like performance optimization, but in the wrong hands, it could be exploited for identifying vulnerabilities and launching targeted attacks.
+-Traffic Inspection: Wireshark inspects network traffic for security purposes, detecting malicious activity benevolently, but it can be used nefariously to gather intelligence on targets or exploit vulnerabilities in communication patterns.
+(*) https://chat.openai.com/c/f10f29c0-c086-4ebd-bfad-d19a3d998709
