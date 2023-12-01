@@ -11,3 +11,5 @@
 - Remote Access VPNs: refers to a temporary connection set up between two or more users and a central location.
 - Intranet-based Site-to-Site: connects more than one local-area network (LAN) to form a wide-area network (WAN).
 - Extranet-based Site-to-Site: are often used by two or more different companies that want to share certain resources but keep others private.
+
+(*) source: https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn
