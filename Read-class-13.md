@@ -13,4 +13,6 @@
 - Objects within a domain can be grouped into organizational units (OUs) to simplify administration and policy management. Administrators can create arbitrary organizational units to mirror functional, geographical, or business structures, and then apply group policies to OUs to simplify administration. OUs also make it easier to delegate control over resources to various administrators.
 ### Explain the benefits of Active Directory, as you would to a family member.
 - AD like sn address book at your computer networks that keeps track of each family member's login details, permissions, and shared resources, ensuring a secure and efficient way for everyone to access.
+### Things I want to know more about
+- Active Directory
 (*) source: https://www.cyberark.com/what-is/active-directory/
